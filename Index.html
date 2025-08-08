@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Certified Trill Selection</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #0d0d1a, #1b0033);
+      color: #fff;
+      font-family: 'Arial Rounded MT Bold', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #000;
+      text-align: center;
+      padding: 1.5em 1em 1em;
+    }
+    header img {
+      width: 300px;
+    }
+    .swiper {
+      padding: 1.5em 0;
+    }
+    .swiper-slide {
+      background: #2a1235;
+      border-radius: 16px;
+      padding: 1em;
+      width: 320px;
+      text-align: center;
+    }
+    .strain-img {
+      border-radius: 12px;
+      width: 100%;
+      height: auto;
+      margin-bottom: 0.75em;
+    }
+    .badge {
+      display: inline-block;
+      background: #ff33cc;
+      color: white;
+      padding: 4px 10px;
+      border-radius: 5px;
+      margin: 0 4px 6px 0;
+      font-size: 0.75em;
+    }
+    .badge.special { background: #ff69b4; }
+    .badge.limited { background: #ff00aa; }
+    h3 { margin: 0.5em 0 0.2em; }
+    select, input, button {
+      margin-top: 10px;
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: none;
+      background: #3e254d;
+      color: #fff;
+      font-size: 0.9em;
+    }
+    .action-buttons {
+      text-align: center;
+      margin: 2em 0;
+    }
+    .action-buttons button {
+      background: #cc00aa;
+      margin: 0.5em;
+    }
+    footer {
+      font-size: 0.75em;
+      color: #bbb;
+      padding: 1em;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://imgur.com/y7Ttw6A.png" alt="Trill Treaze Logo"/>
+  </header>
+
+  <div class="swiper">
+    <div class="swiper-wrapper">
+
+      <div class="swiper-slide">
+        <img src="https://imgur.com/lpkvUh4.png" class="strain-img" alt="Truffle Mac"/>
+        <div class="badge special">Special</div>
+        <h3>Truffle Mac</h3>
+        <p><strong>Indica Dominant Hybrid</strong><br>Relaxed, Calm, Euphoric<br>$40 / $80 / $125 / $230</p>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://imgur.com/2sek63R.png" class="strain-img" alt="Super Buff Cherry"/>
+        <div class="badge special">Special</div>
+        <h3>Super Buff Cherry</h3>
+        <p><strong>Indica Dominant Hybrid</strong><br>Body High, Chill, Euphoric<br>$40 / $80 / $125 / $230</p>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://i.imgur.com/gOcDvd4.png" class="strain-img" alt="Sugar Baby’s"/>
+        <div class="badge limited">Limited Batch</div>
+        <h3>Sugar Baby’s</h3>
+        <p><strong>Hybrid</strong><br>Uplifting, Creative, Balanced<br>$45 / $85 / $140 / $250</p>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://imgur.com/J29IVD7.png" class="strain-img" alt="Alien Runtz Cake"/>
+        <div class="badge">Certified</div>
+        <h3>Alien Runtz Cake</h3>
+        <p><strong>50/50 Hybrid</strong><br>Stoney, Dreamy, Euphoric<br>$45 / $85 / $140 / $250</p>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://imgur.com/VWYdOsH.png" class="strain-img" alt="Space Candy"/>
+        <div class="badge">Certified</div>
+        <h3>Space Candy</h3>
+        <p><strong>Sativa Dominant</strong><br>Energetic, Euphoric, Buzzed<br>$45 / $85 / $140 / $250</p>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://imgur.com/Vz6vYaC.png" class="strain-img" alt="Gumbo"/>
+        <div class="badge">Certified</div>
+        <h3>Gumbo</h3>
+        <p><strong>Indica</strong><br>Body Melt, Heady, Sedative<br>$45 / $85 / $140 / $250</p>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://imgur.com/1Rmxl4i.png" class="strain-img" alt="Royal Runtz"/>
+        <div class="badge">Certified</div>
+        <h3>Royal Runtz</h3>
+        <p><strong>Indica Dominant Hybrid</strong><br>Relaxed, Euphoric, Happy<br>$45 / $85 / $140 / $250</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="action-buttons">
+    <button onclick="window.location.href='sms:8327446663'">📲 Reserve via iMessage/SMS</button>
+    <button onclick="copyToClipboard()">📋 Copy for Signal</button>
+    <button onclick="window.open('https://instagram.com/trilltreaze', '_blank')">📸 Follow IG</button>
+  </div>
+
+  <div style="text-align: center; margin-top: 1em;">
+    <label for="delivery">Pickup or Delivery:</label><br>
+    <select id="delivery"><option>Pickup</option><option>Delivery</option></select>
+    <br/><br/>
+    <label for="addressInput">📍 Delivery Address:</label><br>
+    <input type="text" id="addressInput" placeholder="Enter delivery address..." style="margin-top: 0.5em; padding: 8px; width: 80%; max-width: 400px;">
+  </div>
+
+  <footer>
+    📜 2018 Farm Bill Compliant – Not Legal Advice – 21+ Only <br/>
+    📋 Signal users: tap "Copy" and paste into app manually.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper('.swiper', {
+      slidesPerView: 1.2,
+      spaceBetween: 16,
+      centeredSlides: true,
+      loop: true
+    });
+    function copyToClipboard() {
+      const msg = "🌿 Certified Trill Request: [Insert Selections Here] for pickup/delivery 🔐";
+      navigator.clipboard.writeText(msg).then(() => alert('Copied for Signal!'));
+    }
+  </script>
+</body>
+</html>
